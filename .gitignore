@@ -1,0 +1,5 @@
+.venv
+venv/
+data/raw/
+models/random_forest_pipeline.pkl
+models/xgboost_pipeline.pkl

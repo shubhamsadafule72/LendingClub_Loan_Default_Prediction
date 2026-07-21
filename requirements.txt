@@ -1,0 +1,7 @@
+Pandas
+NumPy
+Scikit-learn
+XGBoost
+Matplotlib
+Seaborn
+Joblib
